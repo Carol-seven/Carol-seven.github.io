@@ -18,7 +18,7 @@ website:
   title: "Shiying Xiao"
   description: "Personal Website of Shiying Xiao"
   favicon: sx.png
-  site-url: https://carol-seven.github.io/
+  site-url: https://shiying-xiao.com/
   google-analytics: "G-69JT637QF5"
   navbar:
     background: "#F2F3F8"
@@ -33,8 +33,6 @@ website:
         file: software.qmd
       - text: CV
         file: cv_resume/CV_ShiyingXiao.pdf
-      - text: Resume
-        file: cv_resume/Resume_ShiyingXiao.pdf
       - text: "![](kiwi/paws.svg)"
         file: kiwi.qmd
     right:
@@ -46,6 +44,8 @@ website:
         href: https://scholar.google.com/citations?user=s-TZZPgAAAAJ
       - text: "{{< ai orcid size=xl >}}"
         href: https://orcid.org/0000-0002-8846-3258
+      - text: "{{< ai researcherid size=xl >}}"
+        href: https://www.webofscience.com/wos/author/record/RGK-4761-2026
       - text: "{{< ai researchgate size=xl >}}"
         href: https://www.researchgate.net/profile/Shiying-Xiao-2
     search: true
