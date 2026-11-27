@@ -11,8 +11,6 @@ title: Research Interests
 
 - Input-output analysis
 
-- National economic accounting
-
 - Network analysis
 
 - Omics data analysis
