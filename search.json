@@ -18,21 +18,28 @@
     "href": "index.html#education",
     "title": "Shiying Xiao",
     "section": "Education",
-    "text": "Education\n M.S. in Statistics, 2026\nUniversity of Connecticut\n M.A. in Statistics, 2022\nShanxi University of Finance and Economics\n B.A. in Insurance, 2019\nShanxi University of Finance and Economics"
+    "text": "Education\n M.Sc. in Statistics, 2026\nUniversity of Connecticut\n M.Econ. in Statistics, 2022\nShanxi University of Finance and Economics\n B.Econ. in Insurance, 2019\nShanxi University of Finance and Economics"
   },
   {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research Interests",
+    "objectID": "software.html",
+    "href": "software.html",
+    "title": "Shiying Xiao",
     "section": "",
-    "text": "Applied econometrics\nBiostatistics\nHigh-dimensional data\nInput-output analysis\nNational economic accounting\nNetwork analysis\nOmics data analysis\nPublic health applications\nStatistical computing"
+    "text": "R Package Name\nTitle\nLatest\n\n\n\n\ncovLW\nLedoit–Wolf Covariance Matrix Estimators\n\n\n\ngrasps\nGroupwise Regularized Adaptive Sparse Precision Solution\n\n\n\nionet\nNetwork Analysis for Input-Output Tables\n\n\n\nmsDiaLogue\nAnalysis and Visuals for Data-Independent Acquisition Mass Spectrometry Data\n\n\n\npecan\nPortfolio for Economic Complexity Analysis and Navigation\n\n\n\nspice  fcstat\nSparse Precision (Inverse Covariance) Estimation  Statistical Methods for Estimating Functional Connectivity in fMRI Data"
+  },
+  {
+    "objectID": "publications/wang2021regional.html",
+    "href": "publications/wang2021regional.html",
+    "title": "Shiying Xiao",
+    "section": "",
+    "text": "We analyze the regional and sectoral structure of the Chinese economy with the province-sector MRIOTs of China in 2007 and 2012 using network analysis tools. Network topology, community detection, and weighted PageRank characterize economic interactions, regional clusters, and influential province-sectors. The analysis reveals geographically structured communities and increasing regional fragmentation during a period of rapid economic growth. The implementation is publicly available on GitHub."
   },
   {
     "objectID": "publications/xiao2022incorporating.html",
     "href": "publications/xiao2022incorporating.html",
     "title": "Shiying Xiao",
     "section": "",
-    "text": "We propose a novel betweenness centrality measure that incorporates available node-specific auxiliary information for weighted, directed networks. The implementation is publicly available in an R package ionet."
+    "text": "We propose a novel betweenness centrality measure that incorporates available node-specific auxiliary information for weighted, directed networks. Based on strongest paths, the measure captures economic pull effects and allows sectoral importance to reflect information beyond input-output flows. Simulations and an application to China’s input-output network demonstrate its usefulness for identifying key sectors. The implementation is publicly available in the R package ionet."
   },
   {
     "objectID": "kiwi.html",
@@ -42,38 +49,59 @@
     "text": "Previous\nNext\n\nI started raising a Sphynx cat named Kiwi in March 2024.\nBorn on August 25, 2023 in Toronto, he has brought immense joy into my life.\nKiwi is a little embodiment of affection, writing ‘pet me’ haikus with his\ngrape-like eyes and rolling around like a sugar-dusted mochi ball.\nWitnessing his growth has been incredibly rewarding."
   },
   {
-    "objectID": "publications/wang2021regional.html",
-    "href": "publications/wang2021regional.html",
+    "objectID": "publications/wang2026comparison.html",
+    "href": "publications/wang2026comparison.html",
     "title": "Shiying Xiao",
     "section": "",
-    "text": "We analyze the regional and sectoral structure of the Chinese economy with the province-sector MRIOTs of China in 2007 and 2012 using network analysis tools. The implementation is publicly available on GitHub."
+    "text": "We compare the sectoral structures of China and Japan using annual input-output networks from 1995 to 2018. Network strength, assortativity, PageRank centrality, and community detection characterize intersectoral interactions and their evolution. The analysis highlights the central roles of manufacturing in China and services in Japan, while revealing stable sectoral communities despite changes in individual sectors’ roles."
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research Interests",
+    "section": "",
+    "text": "Applied econometrics\nBiostatistics\nHigh-dimensional data\nInput-output analysis\nNetwork analysis\nOmics data analysis\nPublic health applications\nStatistical computing"
   },
   {
     "objectID": "publications.html",
     "href": "publications.html",
     "title": "Shiying Xiao",
     "section": "",
-    "text": "Published in Physica A: Statistical Mechanics and its Applications, 2022.\nWe propose a novel betweenness centrality measure that incorporates available node-specific auxiliary information for weighted, directed networks. The implementation is publicly available in an R package ionet.\nRecommended citation: Xiao, S., Yan, J. and Zhang, P. “Incoporating auxiliary information in betweenness measure for input-output networks”. Physica A: Statistical Mechanics and its Applications, 607, 128200. 10.1016/j.physa.2022.128200.\n\n\n\n\nBibTeX\n\n@article{xiao2022incorporating,\n  title = {Incoporating Auxiliary Information in Betweenness Measure for Input-Output Networks},\n  author = {Xiao, Shiying and Yan, Jun and Zhang, Panpan},\n  journal = {Physica A: Statistical Mechanics and its Applications},\n  volume = 607,\n  pages = 128200,\n  year = 2022,\n  publisher = {Elsevier},\n  doi = {10.1016/j.physa.2022.128200}\n}"
+    "text": "[5] Wang, T., Yan, J. and Xiao, S. (2026+). Comparison of sectoral structures between China and Japan: A network perspective. Economic Systems Research, In press.\n\n\n[4] Thornton, S., Szymanski, M. R., Brewer, G. J., Casa, D. J., Moore, T. E., Xiao, S., Green, A. A., Pardee, K. and Lee, E. C. (2026). Sample processing methods affect salivary metabolomics in human exercise-stress studies. Metabolomics, 22(4), 123. 10.1007/s11306-026-02504-7.\n\n\n[3] Seyednejad, A., Sacko, T. J., Babigian, C. J., Moore, T. E., Xiao, S., Liddle, J. C. and Sartor, G. C. (2026). Cocaine-induced changes in the BRD4 interactome identifies casein kinase 1 epsilon as a therapeutic target. Journal of Neurochemistry, 170(1), e70336. 10.1111/jnc.70336.\n\n\n[2] Xiao, S., Yan, J. and Zhang, P. (2022). Incorporating auxiliary information in betweenness measure for input-output networks. Physica A: Statistical Mechanics and its Applications, 607, 128200. 10.1016/j.physa.2022.128200.\n\n\n[1] Wang, T., Xiao, S., Yan, J. and Zhang, P. (2021). Regional and sectoral structures of the Chinese economy: A network perspective from multi-regional input-output tables. Physica A: Statistical Mechanics and its Applications, 581, 126196. 10.1016/j.physa.2021.126196."
   },
   {
-    "objectID": "publications.html#incoporating-auxiliary-information-in-betweenness-measure-for-input-output-networks",
-    "href": "publications.html#incoporating-auxiliary-information-in-betweenness-measure-for-input-output-networks",
+    "objectID": "publications.html#journal-articles",
+    "href": "publications.html#journal-articles",
     "title": "Shiying Xiao",
     "section": "",
-    "text": "Published in Physica A: Statistical Mechanics and its Applications, 2022.\nWe propose a novel betweenness centrality measure that incorporates available node-specific auxiliary information for weighted, directed networks. The implementation is publicly available in an R package ionet.\nRecommended citation: Xiao, S., Yan, J. and Zhang, P. “Incoporating auxiliary information in betweenness measure for input-output networks”. Physica A: Statistical Mechanics and its Applications, 607, 128200. 10.1016/j.physa.2022.128200.\n\n\n\n\nBibTeX\n\n@article{xiao2022incorporating,\n  title = {Incoporating Auxiliary Information in Betweenness Measure for Input-Output Networks},\n  author = {Xiao, Shiying and Yan, Jun and Zhang, Panpan},\n  journal = {Physica A: Statistical Mechanics and its Applications},\n  volume = 607,\n  pages = 128200,\n  year = 2022,\n  publisher = {Elsevier},\n  doi = {10.1016/j.physa.2022.128200}\n}"
+    "text": "[5] Wang, T., Yan, J. and Xiao, S. (2026+). Comparison of sectoral structures between China and Japan: A network perspective. Economic Systems Research, In press.\n\n\n[4] Thornton, S., Szymanski, M. R., Brewer, G. J., Casa, D. J., Moore, T. E., Xiao, S., Green, A. A., Pardee, K. and Lee, E. C. (2026). Sample processing methods affect salivary metabolomics in human exercise-stress studies. Metabolomics, 22(4), 123. 10.1007/s11306-026-02504-7.\n\n\n[3] Seyednejad, A., Sacko, T. J., Babigian, C. J., Moore, T. E., Xiao, S., Liddle, J. C. and Sartor, G. C. (2026). Cocaine-induced changes in the BRD4 interactome identifies casein kinase 1 epsilon as a therapeutic target. Journal of Neurochemistry, 170(1), e70336. 10.1111/jnc.70336.\n\n\n[2] Xiao, S., Yan, J. and Zhang, P. (2022). Incorporating auxiliary information in betweenness measure for input-output networks. Physica A: Statistical Mechanics and its Applications, 607, 128200. 10.1016/j.physa.2022.128200.\n\n\n[1] Wang, T., Xiao, S., Yan, J. and Zhang, P. (2021). Regional and sectoral structures of the Chinese economy: A network perspective from multi-regional input-output tables. Physica A: Statistical Mechanics and its Applications, 581, 126196. 10.1016/j.physa.2021.126196."
+  },
+  {
+    "objectID": "publications.html#manuscripts",
+    "href": "publications.html#manuscripts",
+    "title": "Shiying Xiao",
+    "section": "Manuscripts",
+    "text": "Manuscripts\n\n[5] Zhang, P., Xiao, S., Robb, W. H., Liu, D., Jefferson, A. L. and Yan, J. (2026+). Gaussian graphical models for functional connectivity analysis: A statistical review with applications to Alzheimer’s disease. Statistics and Data Science in Imaging, In revision. 10.48550/arXiv.2604.10249.\n\n\n[4] Xiao, S., Yan, J. and Zhang, P. (2026+). Precision matrix estimation via bi-level regularization with R package grasps.\n\n\n[3] Xiao, S., Liddle, J. C., Balsbaugh, J., Watt, C. and Moore, T. E. (2026+). msDiaLogue: Analyzing and visualizing DIA proteomics data in R.\n\n\n[2] Xiao, S., Yan, J. and Zhang, P. (2026+). Estimating brain functional networks via group-structured regularization.\n\n\n[1] Aladelokun, O., Benitez, K., Shen, X., Jain, A., Berardi, D., Lu, L., Gardner, E., Yang, J., Almawazini, M., Rattray, N. J. W., Butensky, S., Xiao, S., Siddique, S., Berner, A. M., Aalizadeh, R., Vasiliou, V., Paty, P. B., Garcia-Milian, R., Khan, S. A. and Johnson, C. H. (2026+). Sex-specific metabolic phenotypes in early-onset colorectal cancer. Under review."
+  },
+  {
+    "objectID": "publications.html#comparison-of-sectoral-structures-between-china-and-japan-a-network-perspective",
+    "href": "publications.html#comparison-of-sectoral-structures-between-china-and-japan-a-network-perspective",
+    "title": "Shiying Xiao",
+    "section": "Comparison of sectoral structures between China and Japan: A network perspective",
+    "text": "Comparison of sectoral structures between China and Japan: A network perspective\n\n\n\n\nPublished in Economic Systems Research, 2026+.\nWe compare the sectoral structures of China and Japan using annual input-output networks from 1995 to 2018. Network strength, assortativity, PageRank centrality, and community detection characterize intersectoral interactions and their evolution. The analysis highlights the central roles of manufacturing in China and services in Japan, while revealing stable sectoral communities despite changes in individual sectors’ roles.\n\n\n\n\nBibTeX\n\n@article{wang2026comparison,\n  title = {Comparison of Sectoral Structures between {C}hina and {J}apan: {A} Network Perspective},\n  author = {Wang, Tao and Yan, Jun and Xiao, Shiying},\n  journal = {Economic Systems Research},\n  year = {2026+},\n  pages = {In press},\n  publisher = {Taylor \\& Francis}\n}"
+  },
+  {
+    "objectID": "publications.html#incorporating-auxiliary-information-in-betweenness-measure-for-input-output-networks",
+    "href": "publications.html#incorporating-auxiliary-information-in-betweenness-measure-for-input-output-networks",
+    "title": "Shiying Xiao",
+    "section": "Incorporating auxiliary information in betweenness measure for input-output networks",
+    "text": "Incorporating auxiliary information in betweenness measure for input-output networks\n\n\n\n\nPublished in Physica A: Statistical Mechanics and its Applications, 2022.\nWe propose a novel betweenness centrality measure that incorporates available node-specific auxiliary information for weighted, directed networks. Based on strongest paths, the measure captures economic pull effects and allows sectoral importance to reflect information beyond input-output flows. Simulations and an application to China’s input-output network demonstrate its usefulness for identifying key sectors. The implementation is publicly available in the R package ionet.\n\n\n\n\nBibTeX\n\n@article{xiao2022incorporating,\n  title = {Incorporating Auxiliary Information in Betweenness Measure for Input-Output Networks},\n  author = {Xiao, Shiying and Yan, Jun and Zhang, Panpan},\n  journal = {Physica A: Statistical Mechanics and its Applications},\n  volume = 607,\n  pages = 128200,\n  year = 2022,\n  doi = {10.1016/j.physa.2022.128200},\n  publisher = {Elsevier}\n}"
   },
   {
     "objectID": "publications.html#regional-and-sectoral-structures-of-the-chinese-economy-a-network-perspective-from-multi-regional-input-output-tables",
     "href": "publications.html#regional-and-sectoral-structures-of-the-chinese-economy-a-network-perspective-from-multi-regional-input-output-tables",
     "title": "Shiying Xiao",
     "section": "Regional and sectoral structures of the Chinese economy: A network perspective from multi-regional input-output tables",
-    "text": "Regional and sectoral structures of the Chinese economy: A network perspective from multi-regional input-output tables\n\n\n\n\nPublished in Physica A: Statistical Mechanics and its Applications, 2021.\nWe analyze the regional and sectoral structure of the Chinese economy with the province-sector MRIOTs of China in 2007 and 2012 using network analysis tools. The implementation is publicly available on GitHub.\nRecommended citation: Wang, T., Xiao, S., Yan, J. and Zhang, P. “Regional and sectoral structures of the Chinese economy: A network perspective from multi-regional input-output tables”. Physica A: Statistical Mechanics and its Applications, 581, 126196. 10.1016/j.physa.2021.126196.\n\n\n\n\nBibTeX\n\n@article{wang2021regional,\n  title = {Regional and Sectoral Structures of the {C}hinese Economy: {A} Network Perspective from Multi-Regional Input-Output Tables},\n  author = {Wang, Tao and Xiao, Shiying and Yan, Jun and Zhang, Panpan},\n  journal = {Physica A: Statistical Mechanics and its Applications},\n  volume = 581,\n  pages = 126196,\n  year = 2021,\n  publisher = {Elsevier},\n  doi = {10.1016/j.physa.2021.126196}\n}"
-  },
-  {
-    "objectID": "software.html",
-    "href": "software.html",
-    "title": "Shiying Xiao",
-    "section": "",
-    "text": "R Package Name\nTitle\nLatest\n\n\n\n\ngrasps\nGroupwise Regularized Adaptive Sparse Precision Solution\n\n\n\nionet\nNetwork Analysis for Input-Output Tables\n\n\n\nmsDiaLogue\nAnalysis and Visuals for Data-Independent Aquisition Mass Spectrometry Data\n\n\n\npecan\nPortfolio for Economic Complexity Analysis and Navigation\n\n\n\nspice  fcstat\nSparse Precision (Inverse Covariance) Estimation  Statistical Methods for Estimating Functional Connectivity in fMRI Data"
+    "text": "Regional and sectoral structures of the Chinese economy: A network perspective from multi-regional input-output tables\n\n\n\n\nPublished in Physica A: Statistical Mechanics and its Applications, 2021.\nWe analyze the regional and sectoral structure of the Chinese economy with the province-sector MRIOTs of China in 2007 and 2012 using network analysis tools. Network topology, community detection, and weighted PageRank characterize economic interactions, regional clusters, and influential province-sectors. The analysis reveals geographically structured communities and increasing regional fragmentation during a period of rapid economic growth. The implementation is publicly available on GitHub.\n\n\n\n\nBibTeX\n\n@article{wang2021regional,\n  title = {Regional and Sectoral Structures of the {C}hinese Economy: {A} Network Perspective from Multi-Regional Input-Output Tables},\n  author = {Wang, Tao and Xiao, Shiying and Yan, Jun and Zhang, Panpan},\n  journal = {Physica A: Statistical Mechanics and its Applications},\n  volume = 581,\n  pages = 126196,\n  year = 2021,\n  doi = {10.1016/j.physa.2021.126196},\n  publisher = {Elsevier}\n}"
   }
 ]

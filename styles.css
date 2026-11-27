@@ -9,3 +9,12 @@
   margin-top: 0 !important;
   margin-bottom: 0 !important;
 }
+
+.publication-item {
+  padding-left: 2.5ch;
+  text-indent: -2.5ch;
+}
+
+.publication-item > p {
+  margin-bottom: 0.8em;
+}
