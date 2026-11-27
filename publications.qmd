@@ -1,6 +1,9 @@
 ---
-bibliography: publications/refs.bib
+bibliography: cv_resume/refs.bib
 csl: publications/sx-style.csl
+citeproc: false
+filters:
+  - publications/sx-style.lua
 knitr:
   opts_chunk:
     echo: false
@@ -8,22 +11,42 @@ knitr:
     results: 'asis'
     warning: false
 link-citations: false
-notice: |
-  @*
 suppress-bibliography: true
 ---
 
 ```{r}
 source("publications/utility.R")
-mybib <- read_bibtex("publications/refs.bib")
+mybib <- read_bibtex("cv_resume/refs.bib")
 mykey <- names(mybib)
 myyear <- sub(".*?([0-9]{4}).*", "\\1", mykey)
 myorder <- order(myyear, mykey, decreasing = TRUE)
 mybib <- mybib[myorder]
+is_article <- vapply(
+  mybib,
+  function(entry) entry$worktype %in% c("research", "consulting"),
+  logical(1)
+)
+is_manuscript <- vapply(
+  mybib,
+  function(entry) identical(entry$worktype, "manuscript"),
+  logical(1)
+)
+groups <- list("Journal Articles" = names(mybib)[is_article],
+               "Manuscripts" = names(mybib)[is_manuscript])
+for (heading in names(groups)) {
+  cat("## ", heading, "\n\n", sep = "")
+  keys <- groups[[heading]]
+  for (k in seq_along(keys)) {
+    cat(sprintf("::: {.publication-item}\n\\[%d\\] @%s\n\n:::\n\n",
+                length(keys) - k + 1, keys[k]))
+  }
+}
+cat('<div style="height: 1.7rem;"></div>\n\n')
 for (k in names(mybib)) {
   entry <- mybib[[k]]
-  cat("## ", entry$title, "\n\n", sep = "")
-  cat(
+  if (identical(entry$worktype, "research")) {
+    cat("## ", entry$title, "\n\n", sep = "")
+    cat(
 ":::: {.columns}
 ::: {.column width=\"40%\"}
 ![](publications/", k, ".png){style=\"max-width:95%;\"}
@@ -31,16 +54,16 @@ for (k in names(mybib)) {
 
 ::: {.column width=\"60%\"}
 Published in *", entry$journal, "*, ", entry$year, ".\n\n",
-paste(readLines(sprintf("publications/%s.md", k)), collapse = " "), "\n\n",
-"Recommended citation: @", k, "
+paste(readLines(sprintf("publications/%s.md", k)), collapse = " "), "\n\n", "
 :::
 ::::
 
 ", sep = "")
-  cat("<details>\n")
-  cat("<summary>BibTeX</summary>\n")
-  print_entry(k)
-  cat("\n</details>\n")
+    cat("<details>\n")
+    cat("<summary>BibTeX</summary>\n")
+    print_entry(k)
+    cat("\n</details>\n")
+  }
 }
 ```
 

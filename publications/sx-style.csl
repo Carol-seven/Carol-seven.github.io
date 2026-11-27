@@ -17,21 +17,29 @@
       <names variable="author">
         <name
           form="long"
-          initialize-with="."
+          initialize-with=". "
           name-as-sort-order="all"
           and="text"
           delimiter=", "
           delimiter-precedes-last="never"/>
       </names>
 
+      <!-- Year -->
+      <date variable="issued" prefix=" (" suffix=").">
+        <date-part name="year"/>
+      </date>
+
       <!-- Title -->
-      <text variable="title" prefix=" “" suffix="”. "/>
+      <text variable="title" prefix=" " suffix=". "/>
 
       <!-- Journal (italic) -->
       <text variable="container-title" font-style="italic" suffix=", "/>
 
-      <!-- Volume -->
-      <text variable="volume" suffix=", "/>
+      <!-- Volume and Number -->
+      <group suffix=", ">
+      <text variable="volume"/>
+      <text variable="issue" prefix="(" suffix=")"/>
+      </group>
 
       <!-- Pages -->
       <text variable="page" suffix=". "/>
@@ -43,6 +51,8 @@
 
   <!-- bibliography -->
   <bibliography>
-    <layout/>
-  </bibliography>
+  <layout>
+    <text variable="title"/>
+  </layout>
+</bibliography>
 </style>

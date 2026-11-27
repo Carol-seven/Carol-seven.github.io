@@ -28,14 +28,22 @@ revert_bib_title <- function(title) {
   return(paste0(out_chars, collapse = ""))
 }
 
-revert_bib_author <- function(author) {
-  parts <- strsplit(author, "\\s+and\\s+", perl = TRUE)[[1]]
-  parts <- trimws(parts)
-  return(as.list(parts))
+merge_bib_lines <- function(lines) {
+  merged <- character()
+  for (line in trimws(lines)) {
+    if (!nzchar(line)) next
+    if (grepl("^@|^[[:alnum:]_]+\\s*=|^}\\s*,?\\s*$", line)) {
+      merged <- c(merged, line)
+    } else {
+      n <- length(merged)
+      merged[n] <- paste(merged[n], line)
+    }
+  }
+  return(merged)
 }
 
 parse_bib_entry <- function(entry_lines) {
-  entry_lines <- trimws(entry_lines)
+  entry_lines <- merge_bib_lines(entry_lines)
   key <- sub("^@[a-zA-Z]+\\{([^,]+),.*", "\\1", entry_lines[1])
   fields <- entry_lines[grepl("=", entry_lines)]
   res <- list()
@@ -44,8 +52,6 @@ parse_bib_entry <- function(entry_lines) {
     value <- sub("^[a-zA-Z]+\\s*=\\s*\\{?(.*?)\\}?,?$", "\\1", ln)
     if (field == "title") {
       value <- revert_bib_title(value)
-    } else if (field == "author") {
-      value <- revert_bib_author(value)
     }
     res[[field]] <- value
   }
@@ -57,10 +63,8 @@ parse_bib_entry <- function(entry_lines) {
 read_bibtex <- function(file) {
   lines <- trimws(readLines(file, warn = FALSE))
   init <- grep("^@", lines)
-  bib <- data.frame(
-    entry = sub("^@([a-zA-Z]+)\\{.*", "\\1", lines[init]),
-    init = init,
-    end = c(init[-1] - 1, length(lines)))
+  bib <- data.frame(init = init,
+                    end = c(init[-1] - 1, length(lines)))
   res <- sapply(seq_len(nrow(bib)), function(k) {
     entry_lines <- lines[seq(bib$init[k], bib$end[k])]
     entry_lines <- entry_lines[entry_lines != ""]
@@ -69,7 +73,7 @@ read_bibtex <- function(file) {
   return(res)
 }
 
-print_entry <- function(key, file = "publications/refs.bib") {
+print_entry <- function(key, file = "cv_resume/refs.bib") {
   lines <- readLines(file, warn = FALSE)
   pattern <- paste0("^@", ".*\\{", key, "\\s*,")
   init <- grep(pattern, lines)
@@ -77,7 +81,13 @@ print_entry <- function(key, file = "publications/refs.bib") {
   while (end <= length(lines) && !grepl("^}\\s*,?\\s*$", lines[end])) {
     end <- end + 1
   }
+  entry_lines <- merge_bib_lines(lines[init:end])
+  entry_lines <- entry_lines[!grepl("^(corresponding|worktype)\\s*=",
+                                    entry_lines, ignore.case = TRUE)]
+  is_field <- grepl("^[[:alnum:]_]+\\s*=", entry_lines)
+  entry_lines[is_field] <- paste0("  ",
+                                  sub("\\s*=\\s*", " = ", entry_lines[is_field]))
   cat("```bibtex\n")
-  cat(lines[init:end], sep = "\n")
+  cat(entry_lines, sep = "\n")
   cat("```\n")
 }
