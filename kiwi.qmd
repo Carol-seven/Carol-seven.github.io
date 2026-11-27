@@ -12,7 +12,8 @@ knitr:
 ```{=html}
 <style>
   #photo-container {
-    width: 40em;
+    width: 100%;
+    max-width: 40em;
     margin: 0 auto;
     text-align: left;
   }
