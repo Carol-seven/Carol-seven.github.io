@@ -41,29 +41,5 @@ for (heading in names(groups)) {
                 length(keys) - k + 1, keys[k]))
   }
 }
-cat('<div style="height: 1.7rem;"></div>\n\n')
-for (k in names(mybib)) {
-  entry <- mybib[[k]]
-  if (identical(entry$worktype, "research")) {
-    cat("## ", entry$title, "\n\n", sep = "")
-    cat(
-":::: {.columns}
-::: {.column width=\"40%\"}
-![](publications/", k, ".png){style=\"max-width:95%;\"}
-:::
-
-::: {.column width=\"60%\"}
-Published in *", entry$journal, "*, ", entry$year, ".\n\n",
-paste(readLines(sprintf("publications/%s.md", k)), collapse = " "), "\n\n", "
-:::
-::::
-
-", sep = "")
-    cat("<details>\n")
-    cat("<summary>BibTeX</summary>\n")
-    print_entry(k)
-    cat("\n</details>\n")
-  }
-}
 ```
 
